@@ -1,0 +1,206 @@
+# Aion-2-Daevanion-Optimizer
+AION 2 Daevanion Board Optimizer &amp; Build Planner
+
+
+Deploy index.html and media/ together. The skill icon packs load one class at a time.
+
+## Skill icon references
+
+- Cleric / Earth's Retribution — https://aion2codex.com/skills/cleric/earths-retribution
+- Cleric / Debilitating Mark — https://aion2codex.com/skills/cleric/debilitating-mark
+- Cleric / Chain of Torment — https://aion2codex.com/skills/cleric/chain-of-torment
+- Cleric / Condemnation — https://aion2codex.com/skills/cleric/condemnation
+- Cleric / Radiant Recovery — https://aion2codex.com/skills/cleric/radiant-recovery
+- Cleric / Bolt — https://aion2codex.com/skills/cleric/thunderbolt
+- Cleric / Judgment Thunder — https://aion2codex.com/skills/cleric/judgment
+- Cleric / Divine Aura — https://aion2codex.com/skills/cleric/divine-aura
+- Cleric / Light of Regeneration — https://aion2codex.com/skills/cleric/light-of-regeneration
+- Cleric / Healing Light — https://aion2codex.com/skills/cleric/healing-light
+- Cleric / Lightning Strike Scattershot — https://aion2codex.com/skills/cleric/lightning-barrage
+- Cleric / Defiance — https://aion2codex.com/skills/cleric/shock-release
+- Cleric / Warm Benediction — https://aion2codex.com/skills/cleric/warm-benediction
+- Cleric / Empyrean Lord's Grace — https://aion2codex.com/skills/cleric/empyrean-lords-grace
+- Cleric / Immortal Veil — https://aion2codex.com/skills/cleric/immortal-veil
+- Cleric / Prayer of Concentration — https://aion2codex.com/skills/cleric/prayer-of-concentration
+- Cleric / Survival Willpower — https://aion2codex.com/skills/cleric/survival-willpower
+- Cleric / Empyrean Lords' Benediction — https://aion2codex.com/skills/cleric/empyrean-lords-benediction
+- Cleric / Healing Enhancement — https://aion2codex.com/skills/cleric/healing-enhancement
+- Cleric / Heal Block — https://aion2codex.com/skills/cleric/heal-block
+- Cleric / Radiant Benediction — https://aion2codex.com/skills/cleric/radiant-benediction
+- Cleric / Earth's Grace — https://aion2codex.com/skills/cleric/earths-grace
+- Gladiator / Keen Strike — https://aion2codex.com/skills/gladiator/keen-strike
+- Gladiator / Leaping Slam — https://aion2codex.com/skills/gladiator/leaping-strike
+- Gladiator / Overhead Slam — https://aion2codex.com/skills/gladiator/overhead-slam
+- Gladiator / Ankle Slice — https://aion2codex.com/skills/gladiator/ankle-slash
+- Gladiator / Aerial Snare — https://aion2codex.com/skills/gladiator/aerial-snare
+- Gladiator / Ruinous Blow — https://aion2codex.com/skills/gladiator/ruinous-blow
+- Gladiator / Rending Blow — https://aion2codex.com/skills/gladiator/rending-blow
+- Gladiator / Mocking Blade — https://aion2codex.com/skills/gladiator/mocking-blade
+- Gladiator / Rush Strike — https://aion2codex.com/skills/gladiator/rush-strike
+- Gladiator / Crushing Wave — https://aion2codex.com/skills/gladiator/crushing-wave
+- Gladiator / Sword Aura Rampage — https://aion2pedia.com/db/skill/11280000/
+- Gladiator / Defiance — https://aion2codex.com/skills/gladiator/shock-release
+- Gladiator / Survival Stance — https://aion2codex.com/skills/gladiator/survival-stance
+- Gladiator / Blood Absorption — https://aion2codex.com/skills/gladiator/blood-absorption
+- Gladiator / Attack Preparation — https://aion2codex.com/skills/gladiator/attack-preparation
+- Gladiator / Destructive Impulse — https://aion2codex.com/skills/gladiator/destructive-impulse
+- Gladiator / Survival Willpower — https://aion2codex.com/skills/gladiator/survival-willpower
+- Gladiator / Protection Armor — https://aion2codex.com/skills/gladiator/protective-armor
+- Gladiator / Identify Weakness — https://aion2codex.com/skills/gladiator/exploit-weakness
+- Gladiator / Impact Hit — https://aion2codex.com/skills/gladiator/impact-hit
+- Gladiator / Experienced Counterstrike — https://aion2codex.com/skills/gladiator/experienced-counter
+- Gladiator / Murderous Burst — https://aion2codex.com/skills/gladiator/mortal-burst
+- Brawler / Flurry — https://aion2codex.com/skills/brawler/chained-strike
+- Brawler / Rampage — https://aion2codex.com/skills/brawler/rampage
+- Brawler / Chain Fist — https://aion2codex.com/skills/brawler/chain-fist
+- Brawler / Sweeping Kick — https://aion2codex.com/skills/brawler/spinning-kick
+- Brawler / Exploding Fist — https://aion2codex.com/skills/brawler/explosive-fist
+- Brawler / Ascending Blow — https://aion2codex.com/skills/brawler/ascending-strike
+- Brawler / Roundhouse — https://aion2codex.com/skills/brawler/flying-kick
+- Brawler / Whirlwind — https://aion2codex.com/skills/brawler/gale-strike
+- Brawler / Typhoon Flurry — https://aion2codex.com/skills/brawler/typhoon-flurry
+- Brawler / Ground Smash — https://aion2codex.com/skills/brawler/ground-slam
+- Brawler / Shoulder Tackle — https://aion2codex.com/skills/brawler/shoulder-charge
+- Brawler / Defiance — https://aion2codex.com/skills/brawler/shock-release
+- Brawler / Mental Conversion — https://aion2codex.com/skills/brawler/mental-conversion
+- Brawler / Shatter Frontline — https://aion2codex.com/skills/brawler/frontal-breakthrough
+- Brawler / Rampage Boost — https://aion2codex.com/skills/brawler/rampage-amplification
+- Brawler / Impact Blow — https://aion2codex.com/skills/brawler/impact-strike
+- Brawler / Revitalization Contract — https://aion2codex.com/skills/brawler/revival-contract
+- Brawler / Hold the Line — https://aion2codex.com/skills/brawler/hold-the-line
+- Brawler / Dominance — https://aion2codex.com/skills/brawler/presence
+- Brawler / Impact Hit — https://aion2codex.com/skills/brawler/impact-hit
+- Brawler / Massive Rage — https://aion2codex.com/skills/brawler/great-rage
+- Brawler / Lightweight — https://aion2codex.com/skills/brawler/lightweight
+- Chanter / Onslaught — https://aion2codex.com/skills/chanter/slaughter
+- Chanter / Rushing Smash — https://aion2codex.com/skills/chanter/rushing-smash
+- Chanter / Wave Blow — https://aion2codex.com/skills/chanter/wave-blow
+- Chanter / Heat Wave Blow — https://aion2codex.com/skills/chanter/headlong-blow
+- Chanter / Dark Crush — https://aion2codex.com/skills/chanter/dark-crush
+- Chanter / Spinning Strike — https://aion2codex.com/skills/chanter/spinning-strike
+- Chanter / Incandescent Blow — https://aion2codex.com/skills/chanter/inexorable-blow
+- Chanter / Impactful Crush — https://aion2codex.com/skills/chanter/backdraft-crush
+- Chanter / Tremor Crush — https://aion2codex.com/skills/chanter/tremor-crash
+- Chanter / Recuperation — https://aion2codex.com/skills/chanter/recuperation
+- Chanter / Gust Rampage — https://aion2codex.com/skills/chanter/gust-rampage
+- Chanter / Defiance — https://aion2codex.com/skills/chanter/shock-release
+- Chanter / Blessing of Life — https://aion2codex.com/skills/chanter/blessing-of-life
+- Chanter / Protection Circle — https://aion2codex.com/skills/chanter/protective-circle
+- Chanter / Attack Preparation — https://aion2codex.com/skills/chanter/attack-preparation
+- Chanter / Raging Spell — https://aion2codex.com/skills/chanter/raging-spell
+- Chanter / Survival Willpower — https://aion2codex.com/skills/chanter/survival-willpower
+- Chanter / Crossguard — https://aion2codex.com/skills/chanter/cross-guard
+- Chanter / Inspiring Spell — https://aion2codex.com/skills/chanter/inspiring-spell
+- Chanter / Impact Hit — https://aion2codex.com/skills/chanter/impact-hit
+- Chanter / Earth's Promise — https://aion2codex.com/skills/chanter/earths-promise
+- Chanter / Wind's Promise — https://aion2codex.com/skills/chanter/winds-promise
+- Templar / Vicious Strike — https://aion2codex.com/skills/templar/vicious-strike
+- Templar / Poach — https://aion2codex.com/skills/templar/poach
+- Templar / Annihilate — https://aion2codex.com/skills/templar/annihilate
+- Templar / Judgment — https://aion2codex.com/skills/templar/judgment
+- Templar / Debilitating Smash — https://aion2codex.com/skills/templar/debilitating-smash
+- Templar / Punishment — https://aion2codex.com/skills/templar/punishment
+- Templar / Pummel — https://aion2codex.com/skills/templar/pummel
+- Templar / Shield Smite — https://aion2codex.com/skills/templar/shield-smite
+- Templar / Shield Rush — https://aion2codex.com/skills/templar/shield-rush
+- Templar / Warding Strike — https://aion2codex.com/skills/templar/warding-strike
+- Templar / Flash Rampage — https://aion2codex.com/skills/templar/flash-rampage
+- Templar / Defiance — https://aion2codex.com/skills/templar/shock-release
+- Templar / Enhance Health — https://aion2codex.com/skills/templar/enhanced-health
+- Templar / Punishing Benediction — https://aion2codex.com/skills/templar/punishing-benediction
+- Templar / Guarding Seal — https://aion2codex.com/skills/templar/guarding-seal
+- Templar / Insulting Roar — https://aion2codex.com/skills/templar/assault-roar
+- Templar / Fury — https://aion2codex.com/skills/templar/fury
+- Templar / Warding Shield — https://aion2codex.com/skills/templar/warding-shield
+- Templar / Ironclad Defense — https://aion2codex.com/skills/templar/ironclad-defense
+- Templar / Impact Hit — https://aion2codex.com/skills/gladiator/impact-hit
+- Templar / Survival Willpower — https://aion2codex.com/skills/cleric/survival-willpower
+- Templar / Block Pain — https://aion2codex.com/skills/templar/block-pain
+- Sorcerer / Flame Arrow — https://aion2codex.com/skills/sorcerer/flame-arrow
+- Sorcerer / Firestorm — https://aion2codex.com/skills/sorcerer/firestorm
+- Sorcerer / Blaze — https://aion2codex.com/skills/sorcerer/blaze
+- Sorcerer / Frost Burst — https://aion2codex.com/skills/sorcerer/frost-burst
+- Sorcerer / Wish of Concentration — https://aion2codex.com/skills/sorcerer/wish-of-concentration
+- Sorcerer / Hellfire — https://aion2codex.com/skills/sorcerer/hellfire
+- Sorcerer / Ice Chain — https://aion2codex.com/skills/sorcerer/ice-chain
+- Sorcerer / Bittercold Wind — https://aion2codex.com/skills/sorcerer/bitter-cold-wind
+- Sorcerer / Frost — https://aion2codex.com/skills/sorcerer/freeze
+- Sorcerer / Winter's Shackles — https://aion2codex.com/skills/sorcerer/winter-shackles
+- Sorcerer / Flame Scattershot — https://aion2codex.com/skills/sorcerer/flame-barrage
+- Sorcerer / Defiance — https://aion2codex.com/skills/sorcerer/shock-release
+- Sorcerer / Fire Mark — https://aion2codex.com/skills/sorcerer/fire-mark
+- Sorcerer / Cold Snap — https://aion2codex.com/skills/sorcerer/frost-summoning
+- Sorcerer / Robe of Cold — https://aion2codex.com/skills/sorcerer/robe-of-frost
+- Sorcerer / Grace of Resistance — https://aion2codex.com/skills/sorcerer/grace-of-resistance
+- Sorcerer / Revitalization Contract — https://aion2codex.com/skills/sorcerer/revival-contract
+- Sorcerer / Robe of Earth — https://aion2codex.com/skills/sorcerer/robe-of-earth
+- Sorcerer / Robe of Flame — https://aion2codex.com/skills/sorcerer/robe-of-flame
+- Sorcerer / Absorb Essence — https://aion2codex.com/skills/sorcerer/absorb-essence
+- Sorcerer / Grace of Enhancement — https://aion2codex.com/skills/sorcerer/grace-of-enhancement
+- Sorcerer / Vitality Evaporation — https://aion2codex.com/skills/sorcerer/life-evaporation
+- Spiritmaster / Cold Shock — https://aion2codex.com/skills/spiritmaster/cold-shock
+- Spiritmaster / Summon: Fire Spirit — https://aion2codex.com/skills/spiritmaster/summon-fire-spirit
+- Spiritmaster / Jointstrike: Curse — https://aion2codex.com/skills/spiritmaster/joint-curse
+- Spiritmaster / Summon: Earth Spirit — https://aion2codex.com/skills/spiritmaster/summon-earth-spirit
+- Spiritmaster / Dimensional Control — https://aion2codex.com/skills/spiritmaster/dimensional-control
+- Spiritmaster / Elemental Fusion — https://aion2codex.com/skills/spiritmaster/elemental-fusion
+- Spiritmaster / Combustion — https://aion2codex.com/skills/spiritmaster/combustion
+- Spiritmaster / Summon: Water Spirit — https://aion2codex.com/skills/spiritmaster/summon-water-spirit
+- Spiritmaster / Soul's Cry — https://aion2codex.com/skills/spiritmaster/soul-cry
+- Spiritmaster / Summon: Wind Spirit — https://aion2codex.com/skills/spiritmaster/summon-wind-spirit
+- Spiritmaster / Rapid Scattershot — https://aion2codex.com/skills/spiritmaster/rapid-scatter
+- Spiritmaster / Defiance — https://aion2codex.com/skills/spiritmaster/shock-release
+- Spiritmaster / Spirit Strike — https://aion2codex.com/skills/spiritmaster/spirit-strike
+- Spiritmaster / Spirit's Descent — https://aion2codex.com/skills/spiritmaster/spirit-advent
+- Spiritmaster / Spirit Revitalization — https://aion2codex.com/skills/spiritmaster/spirit-revitalization
+- Spiritmaster / Spirit Communion — https://aion2codex.com/skills/spiritmaster/spirit-communion
+- Spiritmaster / Element Unification — https://aion2codex.com/skills/spiritmaster/elemental-unification
+- Spiritmaster / Spirit Protection — https://aion2codex.com/skills/spiritmaster/spirit-protection
+- Spiritmaster / Corrode — https://aion2codex.com/skills/spiritmaster/erosion
+- Spiritmaster / Mental Focus — https://aion2codex.com/skills/spiritmaster/mental-focus
+- Spiritmaster / Consecutive Countercurrent — https://aion2codex.com/skills/spiritmaster/reverse-flow
+- Spiritmaster / Revitalization Contract — https://aion2codex.com/skills/spiritmaster/revival-contract
+- Assassin / Quick Slice — https://aion2codex.com/skills/assassin/quick-slice
+- Assassin / Shadowstrike — https://aion2codex.com/skills/assassin/shadow-strike
+- Assassin / Heart Gore — https://aion2codex.com/skills/assassin/heartcore
+- Assassin / Whirlwind Slice — https://aion2codex.com/skills/assassin/whirlwind-slice
+- Assassin / Shadow Fall — https://aion2codex.com/skills/assassin/shadow-fall
+- Assassin / Insignia Explosion — https://aion2codex.com/skills/assassin/insignia-explosion
+- Assassin / Ambush — https://aion2codex.com/skills/assassin/ambush
+- Assassin / Savage Roar — https://aion2codex.com/skills/assassin/savage-roar
+- Assassin / Infiltrate — https://aion2codex.com/skills/assassin/infiltrate
+- Assassin / Flash Slice — https://aion2codex.com/skills/assassin/flash-slice
+- Assassin / Storm Rampage — https://aion2codex.com/skills/assassin/storm-rampage
+- Assassin / Defiance — https://aion2codex.com/skills/assassin/shock-release
+- Assassin / Heightened Sixth Sense — https://aion2codex.com/skills/assassin/enhanced-sixth-sense
+- Assassin / Apply Poison — https://aion2codex.com/skills/assassin/apply-poison
+- Assassin / Assault Stance — https://aion2codex.com/skills/assassin/assault-stance
+- Assassin / Ambush Stance — https://aion2codex.com/skills/assassin/ambush-stance
+- Assassin / Revitalization Contract — https://aion2codex.com/skills/assassin/revival-contract
+- Assassin / Exploit Weakness — https://aion2codex.com/skills/assassin/exploit-weakness
+- Assassin / Rear Smite — https://aion2codex.com/skills/assassin/rear-smite
+- Assassin / Impact Hit — https://aion2codex.com/skills/assassin/impact-hit
+- Assassin / Defense Break — https://aion2codex.com/skills/assassin/defense-crack
+- Assassin / Determination — https://aion2codex.com/skills/assassin/resolve
+- Ranger / Snipe — https://aion2codex.com/skills/ranger/snipe
+- Ranger / Snare Shot — https://aion2codex.com/skills/ranger/snare-shot
+- Ranger / Drill Dart — https://aion2codex.com/skills/ranger/drill-dart
+- Ranger / Burst Arrow — https://aion2codex.com/skills/ranger/burst-arrow
+- Ranger / Explosion Trap — https://aion2codex.com/skills/ranger/explosion-trap
+- Ranger / Tempest Shot — https://aion2codex.com/skills/ranger/tempest-shot
+- Ranger / Deadshot — https://aion2codex.com/skills/ranger/dead-shot
+- Ranger / Marking Shot — https://aion2codex.com/skills/ranger/marking-shot
+- Ranger / Suppressing Arrow — https://aion2codex.com/skills/ranger/suppressing-arrow
+- Ranger / Gale Arrow — https://aion2codex.com/skills/ranger/gale-arrow
+- Ranger / Arrow Scattershot — https://aion2codex.com/skills/ranger/arrow-scatter-shot
+- Ranger / Defiance — https://aion2codex.com/skills/ranger/shock-release
+- Ranger / Vigilant Eye — https://aion2codex.com/skills/ranger/vigilant-eye
+- Ranger / Wind Vigor — https://aion2codex.com/skills/ranger/wind-vigor
+- Ranger / Hunter's Resolve — https://aion2codex.com/skills/ranger/hunters-resolve
+- Ranger / Rooting Eye — https://aion2codex.com/skills/ranger/rooting-eye
+- Ranger / Revitalization Contract — https://aion2codex.com/skills/ranger/revival-contract
+- Ranger / Concentrated Fire — https://aion2codex.com/skills/ranger/concentrated-fire
+- Ranger / Focused Eye — https://aion2codex.com/skills/ranger/focused-eye
+- Ranger / Unyielding Resolve — https://aion2codex.com/skills/ranger/resistant-resolve
+- Ranger / Melee Fire — https://aion2codex.com/skills/ranger/melee-fire
+- Ranger / Hunter's Soul — https://aion2codex.com/skills/ranger/hunters-soul
