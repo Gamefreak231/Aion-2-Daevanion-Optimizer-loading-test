@@ -1,0 +1,6 @@
+{
+  "name": "aion2-armory",
+  "main": "worker/entry.mjs",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": true
+}

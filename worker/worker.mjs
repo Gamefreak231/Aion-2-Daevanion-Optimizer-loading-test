@@ -25,21 +25,26 @@ export default {async fetch(request,env){
    const data=await upstream('https://api-search.plaync.com/aion2global/search/v2/character',
     {region,localeInfo:'en-US',keyword,...(serverId?{serverId}:{}),page:1,size:20})
    if(!Array.isArray(data.list))throw Error('Search unavailable.')
-   return send({list:data.list.slice(0,20).map(({name,serverName,serverId,characterId,level})=>({
-    name:name.replace(/<[^>]*>/g,''),serverName,serverId,characterId:decodeURIComponent(characterId),level
+   return send({list:data.list.slice(0,20).map(({name,serverName,serverId,characterId,level,profileImageUrl})=>({
+    name:name.replace(/<[^>]*>/g,''),serverName,serverId,profileImageUrl,characterId:decodeURIComponent(characterId),level
    }))})
   }
   if(!/^\d{1,6}$/.test(serverId||'')||!/^[-_a-zA-Z0-9+/=]{8,180}$/.test(characterId||''))return bad()
   const args={region,lang:'en-US',serverId,characterId}
-  if(pathname==='/profile'){
-   const d=await upstream('https://aion2.plaync.com/api/character/info',args)
-   const {characterName,className,serverName}=d.profile
-   return send({profile:{characterName,className,serverName},daevanion:{boardList:d.daevanion.boardList
-    .filter(b=>pools.includes(b.name)).map(({id,name,openNodeCount})=>({id,name,openNodeCount}))}})
-  }
+  if(pathname==='/profile')return send(await profileData(args))
   const boardId=p.get('boardId')
   if(pathname!=='/board'||!/^\d{1,5}$/.test(boardId||''))return bad()
-  const d=await upstream('https://aion2.plaync.com/api/character/daevanion/detail',{...args,boardId})
-  return send({nodeList:d.nodeList.map(({row,col,open,type,grade,boardId})=>({row,col,open,type,grade,boardId}))})
+  return send(await boardData({...args,boardId}))
  }catch{return send({error:'Armory unavailable or character not public. Try again later.'},502)}
 }}
+
+export async function profileData(args){
+ const d=await upstream('https://aion2.plaync.com/api/character/info',args)
+ const {characterName,className,serverName}=d.profile
+ return {profile:{characterName,className,serverName},daevanion:{boardList:d.daevanion.boardList
+  .filter(b=>pools.includes(b.name)).map(({id,name,openNodeCount})=>({id,name,openNodeCount}))}}
+}
+export async function boardData(args){
+ const d=await upstream('https://aion2.plaync.com/api/character/daevanion/detail',args)
+ return {nodeList:d.nodeList.map(({row,col,open,type,grade,boardId})=>({row,col,open,type,grade,boardId}))}
+}

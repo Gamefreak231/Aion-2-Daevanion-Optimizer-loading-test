@@ -1,0 +1,30 @@
+name: Import all boards
+run-name: Import all boards
+on:
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: "Public Armory URL (or leave empty to use the ARMORY_URL secret)"
+        required: false
+        type: string
+      share:
+        description: "I understand the board link will be visible to readers of this run."
+        type: boolean
+        default: false
+        required: true
+permissions:
+  contents: read
+jobs:
+  boards:
+    if: inputs.share
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Load all seven boards
+        env:
+          ARMORY_URL: ${{ inputs.profile || secrets.ARMORY_URL }}
+          OPTIMIZER_URL: ${{ vars.OPTIMIZER_URL }}
+        run: node import-boards.mjs
