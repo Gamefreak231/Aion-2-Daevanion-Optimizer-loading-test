@@ -4,7 +4,7 @@ const pools=['Nezekan','Zikel','Vaizel','Triniel','Ariel','Azphel','Marchutan']
 async function upstream(path,params){
  const url=new URL(path)
  url.search=new URLSearchParams(params)
- const res=await fetch(url,{headers:{Accept:'application/json'},redirect:'error',signal:AbortSignal.timeout(14000)})
+ const res=await fetch(url,{headers:{Accept:'application/json'},redirect:'manual',signal:AbortSignal.timeout(14000)})
  if(!res.ok)throw Error('Armory request failed ('+res.status+').')
  return res.json()
 }
