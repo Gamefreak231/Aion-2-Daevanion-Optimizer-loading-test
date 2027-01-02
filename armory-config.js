@@ -1,2 +1,2 @@
-// Optional. Set the base URL of your own Worker to enable live Armory requests.
-window.ARMORY_ENDPOINT = ""
+window.ARMORY_ENDPOINT =
+  "https://aion2-armory.gamefreaklp231-fcc.workers.dev"
